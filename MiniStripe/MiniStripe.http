@@ -1,2 +1,13 @@
 @MiniStripe_HostAddress = http://localhost:5208
 
+POST {{MiniStripe_HostAddress}}/accounts
+Content-Type: application/json
+
+{
+  "ownerName": "Gio",
+  "currency": "GEL"
+}
+
+###
+GET {{MiniStripe_HostAddress}}/accounts/8
+Content-Type: application/json

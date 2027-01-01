@@ -46,6 +46,24 @@ namespace MiniStripe.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Accounts");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Balance = 0m,
+                            Currency = 0,
+                            OwnerName = "OutsideGEL",
+                            Type = 1
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Balance = 0m,
+                            Currency = 1,
+                            OwnerName = "OutsideUSD",
+                            Type = 1
+                        });
                 });
 
             modelBuilder.Entity("MiniStripe.Domain.Entry", b =>
